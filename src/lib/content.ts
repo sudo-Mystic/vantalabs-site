@@ -9,22 +9,40 @@ export const navLinks: NavLink[] = [
 
 export const services: ServiceItem[] = [
   {
-    title: "Product Strategy",
+    title: "Web Development",
     description:
-      "Discovery workshops, product framing, and roadmap slicing to ship outcomes quickly.",
-    outcomes: ["Validated direction", "Clear milestones", "Reduced delivery risk"],
+      "Performance-focused websites and custom web applications powered by modern frontend architectures.",
+    outcomes: ["Blazing fast Core Web Vitals", "Responsive UI/UX", "Scalable component systems"],
   },
   {
-    title: "Web Experience Engineering",
+    title: "Mobile App Development",
     description:
-      "Performance-focused websites and web apps with modern UI architecture and strong DX.",
-    outcomes: ["Fast Core Web Vitals", "Accessible interfaces", "Scalable frontend code"],
+      "Native and cross-platform mobile applications engineered for high performance and native feel.",
+    outcomes: ["iOS & Android deployment", "Offline capability", "Native device integration"],
   },
   {
-    title: "Growth Systems",
+    title: "Cloud & Managed Hosting",
     description:
-      "Analytics, experimentation, and conversion flows designed to compound over time.",
-    outcomes: ["Attribution clarity", "Higher conversion", "Experiment velocity"],
+      "Enterprise-grade cloud deployments and managed infrastructure ensuring 99.9% uptime and security.",
+    outcomes: ["Automated scaling", "DDoS protection", "Zero-downtime deployments"],
+  },
+  {
+    title: "DevOps & Infrastructure",
+    description:
+      "Streamlined CI/CD automation, edge networks, and container orchestration for modern software life cycles.",
+    outcomes: ["Rapid release cadence", "Immutable infrastructure", "Automated rollbacks"],
+  },
+  {
+    title: "UI/UX & Product Design",
+    description:
+      "Data-driven interface design and brand systems that drive engagement, accessibility, and delight.",
+    outcomes: ["High-conversion workflows", "WCAG compliance", "Cohesive design tokens"],
+  },
+  {
+    title: "SEO & Growth Systems",
+    description:
+      "Technical search engine optimization paired with advanced analytics to build compounding organic growth.",
+    outcomes: ["Improved organic ranking", "Granular attribution", "A/B testing architecture"],
   },
 ];
 

@@ -1,23 +1,30 @@
 export default function DataProcessingPage() {
   return (
-    <main className="relative min-h-screen pt-40 px-12 pb-32 bg-background">
-      <div className="max-w-screen-md mx-auto">
-        <h1 className="font-headline text-5xl md:text-6xl text-primary mb-8">
-           Data Processing Agreement
-        </h1>
-        <div className="prose prose-invert text-secondary space-y-6">
-          <p>
-            This Data Processing Agreement details our obligations regarding the processing of your data, adhering strictly to global compliance architectures such as GDPR and CCPA.
-          </p>
-          <h3 className="text-primary font-bold pt-6 text-xl">1. Scope of Processing</h3>
-          <p>
-            We process personal data solely for the purposes described in our main services agreement. We utilize robust encryption mechanisms in transit and at rest.
-          </p>
-          <h3 className="text-primary font-bold pt-6 text-xl">2. Sub-processors</h3>
-          <p>
-            VantaLabs engages tier-1 cloud infrastructure providers as sub-processors, ensuring they maintain the highest infrastructural security standards equivalent to or greater than our own.
-          </p>
-          <p className="pt-12 text-sm">Last Updated: October 2024</p>
+    <main className="relative min-h-screen pt-40 px-6 pb-32 bg-background">
+      <div className="max-w-3xl mx-auto">
+        <h1 className="font-headline text-4xl md:text-5xl italic text-primary mb-6">Data Processing Agreement</h1>
+        <p className="text-sm uppercase tracking-widest text-primary/50 mb-16">Last Updated: October 2023</p>
+        
+        <div className="space-y-12 text-secondary leading-relaxed">
+          <section>
+            <h2 className="text-2xl font-bold text-primary mb-4">1. Definitions</h2>
+            <p>In this Data Processing Agreement, "Customer Data" means any personal data that VantaLabs processes on behalf of the Customer in the course of providing services.</p>
+          </section>
+          
+          <section>
+            <h2 className="text-2xl font-bold text-primary mb-4">2. Processing of Customer Data</h2>
+            <p>VantaLabs shall only process Customer Data on behalf of and in accordance with the Customer's documented instructions. VantaLabs shall ensure that persons authorized to process the personal data have committed themselves to confidentiality.</p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold text-primary mb-4">3. Security Measures</h2>
+            <p>Taking into account the state of the art, the costs of implementation and the nature, scope, context and purposes of Processing as well as the risk of varying likelihood and severity for the rights and freedoms of natural persons, VantaLabs shall implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk.</p>
+          </section>
+          
+          <section>
+            <h2 className="text-2xl font-bold text-primary mb-4">4. Sub-processors</h2>
+            <p>The Customer provides general authorization for VantaLabs to engage sub-processors to process personal data. VantaLabs shall inform the Customer of any intended changes concerning the addition or replacement of other sub-processors.</p>
+          </section>
         </div>
       </div>
     </main>
