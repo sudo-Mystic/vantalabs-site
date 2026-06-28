@@ -1,13 +1,14 @@
 import { featuredWork } from "@/lib/content";
 import { assets } from "@/lib/assets";
 import Link from "next/link";
+import { FlickerText } from "@/components/ui/FlickerText";
 
 export default function WorkPage() {
   return (
     <main className="relative min-h-screen pt-40 px-6 md:px-12 pb-32 bg-background overflow-hidden">
       <div className="max-w-screen-xl mx-auto">
         <h1 className="font-headline text-5xl md:text-7xl text-primary mb-8">
-           Selected <br/><span className="italic text-primary/60">Case Studies</span>
+           <FlickerText text="Selected " /><br/><span className="italic text-primary/60"><FlickerText text="Case Studies" /></span>
         </h1>
         <p className="text-xl text-secondary max-w-2xl leading-relaxed mb-24">
           High-impact products and engineered solutions spanning healthcare, commerce, and enterprise infrastructure.

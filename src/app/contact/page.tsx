@@ -1,3 +1,5 @@
+import { FlickerText } from "@/components/ui/FlickerText";
+
 export default function ContactPage() {
   return (
     <main className="relative min-h-screen pt-40 px-6 md:px-12 pb-32 bg-background overflow-hidden flex items-center">
@@ -22,7 +24,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <h4 className="text-xs uppercase tracking-widest text-[var(--color-primary)]/50 font-bold mb-2">Location</h4>
-                <p className="text-lg text-primary font-medium">San Francisco, CA<br/><span className="text-secondary font-normal text-sm mt-1 block">Remote Worldwide Operations</span></p>
+                <p className="text-lg text-primary font-medium">Bangalore, Karnataka, India<br/><span className="text-secondary font-normal text-sm mt-1 block">Remote Worldwide Operations</span></p>
               </div>
             </div>
           </div>

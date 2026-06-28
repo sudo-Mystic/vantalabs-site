@@ -1,4 +1,5 @@
 import { services } from "@/lib/content";
+import { FlickerText } from "@/components/ui/FlickerText";
 
 export default function ServicesPage() {
   return (
@@ -6,7 +7,7 @@ export default function ServicesPage() {
       <div className="max-w-screen-xl mx-auto relative z-10">
         <div className="mb-20 max-w-3xl">
           <h1 className="font-headline text-5xl md:text-7xl text-primary mb-6">
-            Engineering <span className="italic text-primary/60">Capabilities</span>
+            <FlickerText text="Engineering " /><span className="italic text-primary/60"><FlickerText text="Capabilities" /></span>
           </h1>
           <p className="text-xl text-secondary leading-relaxed">
             We operate at the nexus of design and infrastructure, providing specialized interventions that modernize your digital footprint.

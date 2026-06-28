@@ -1,18 +1,10 @@
 "use client";
 
-import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 export function Navbar() {
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
   const pathname = usePathname();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const isActive = (path: string) => {
     return pathname === path ? "text-primary" : "text-secondary hover:text-primary";
@@ -31,17 +23,6 @@ export function Navbar() {
           <Link className={`${isActive("/work")} text-sm font-medium transition-colors duration-200`} href="/work">Work</Link>
         </div>
         <div className="flex items-center space-x-4">
-          {mounted && (
-            <button
-              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-              className="text-primary hover:text-secondary transition-colors"
-              aria-label="Toggle Dark Mode"
-            >
-              <span className="material-symbols-outlined text-xl translate-y-0.5">
-                {theme === "dark" ? "light_mode" : "dark_mode"}
-              </span>
-            </button>
-          )}
           <Link href="/contact" className="inline-block bg-primary text-on-primary px-5 py-2 rounded-full text-xs font-medium tracking-tight hover:scale-105 active:scale-95 transition-transform duration-200">
             Contact Us
           </Link>

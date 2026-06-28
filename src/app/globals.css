@@ -96,6 +96,31 @@
     animation: vantaFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
+  .tubelight-flicker {
+    opacity: 0;
+    animation-name: tubelightFlicker;
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    animation-fill-mode: forwards;
+  }
+
+  @keyframes tubelightFlicker {
+    0% { opacity: 0; }
+    5% { opacity: 0.5; }
+    10% { opacity: 0; }
+    15% { opacity: 1; }
+    25% { opacity: 0.2; }
+    30% { opacity: 1; }
+    40% { opacity: 0; }
+    45% { opacity: 0.8; }
+    55% { opacity: 0; }
+    60% { opacity: 1; }
+    70% { opacity: 0.5; }
+    75% { opacity: 1; }
+    85% { opacity: 0; }
+    95% { opacity: 1; }
+    100% { opacity: 1; }
+  }
+
   @keyframes videoFade {
     0% { opacity: 0; }
     5% { opacity: 1; }

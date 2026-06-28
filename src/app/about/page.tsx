@@ -1,12 +1,14 @@
 import { processSteps } from "@/lib/content";
 import { assets } from "@/lib/assets";
 
+import { FlickerText } from "@/components/ui/FlickerText";
+
 export default function AboutPage() {
   return (
     <main className="relative min-h-screen pt-40 px-6 md:px-12 pb-32 bg-background overflow-hidden">
       <div className="max-w-screen-xl mx-auto">
         <h1 className="font-headline text-5xl md:text-7xl text-primary mb-8 text-balance">
-           Building the <br/><span className="italic text-primary/60">Digital Frontier</span>
+           <FlickerText text="Building the " /><br/><span className="italic text-primary/60"><FlickerText text="Digital Frontier" /></span>
         </h1>
         <p className="text-xl text-secondary max-w-2xl leading-relaxed mb-24">
           VantaLabs is a unified collective of product engineers and strategists building the future of scalable digital infrastructure. We discard legacy paradigms for what comes next.
